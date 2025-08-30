@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Take a Trip</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Exo 2", sans-serif;
+      background: #f2f6f9;
+      color: #333;
+    }
+
+    /* Navigation */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 5%;
+      background: #1f2638;
+    }
+
+    nav h1 {
+      font-size: 1.5rem;
+      color: #fff;
+      margin: 0;
+    }
+
+    nav h1 i {
+      margin-right: 8px;
+      color: #38bdf8;
+    }
+
+    .nav__links {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+    }
+
+    .nav__links li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav__links li a:hover {
+      color: #38bdf8;
+    }
+
+    /* Contact Section */
+    .contact-section {
+      max-width: 800px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .contact-section h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: #0f172a;
+    }
+
+    .contact-section form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .contact-section label {
+      font-weight: 600;
+      text-align: left;
+    }
+
+    .contact-section input,
+    .contact-section textarea {
+      width: 100%;
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+      transition: 0.3s;
+    }
+
+    .contact-section input:focus,
+    .contact-section textarea:focus {
+      border-color: #38bdf8;
+      outline: none;
+      box-shadow: 0 0 5px rgba(56,189,248,0.5);
+    }
+
+    .contact-section button {
+      background: #0f172a;
+      color: #fff;
+      padding: 0.9rem;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .contact-section button:hover {
+      background: #1e293b;
+    }
+
+    /* Footer */
+    footer {
+      background: #03060c;
+      padding: 2rem 5%;
+      text-align: center;
+      margin-top: 3rem;
+    }
+
+    footer h1 {
+      font-size: 1.2rem;
+      margin: 0;
+      color: #fff;
+    }
+
+    footer .social__icons {
+      margin: 1rem 0;
+    }
+
+    footer .social__icons span {
+      font-size: 1.5rem;
+      margin: 0 8px;
+      color: #38bdf8;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    footer .social__icons span:hover {
+      color: #fff;
+    }
+
+    footer p {
+      color: #bbb;
+      font-size: 0.9rem;
+      margin-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1><i class="fa-solid fa-earth-americas"></i> Take a Trip</h1>
+    <ul class="nav__links">
+      <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+      <li><a href="service.html"><i class="fa-solid fa-percent"></i> Services</a></li>
+      <li><a href="special.html"><i class="fa-solid fa-location-dot"></i> Special Destinations</a></li>
+      <li><a href="contact.html"><i class="fa-solid fa-id-badge"></i> Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <form action="#">
+      <label for="username">Name</label>
+      <input type="text" id="username" placeholder="Enter your name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="yourmail@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" rows="6" placeholder="Write your message..."></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h1><i class="fa-solid fa-earth-americas"></i> Take a Trip</h1>
+    <div class="social__icons">
+      <span><i class="ri-facebook-circle-fill"></i></span>
+      <span><i class="ri-twitter-x-line"></i></span>
+      <span><i class="ri-instagram-fill"></i></span>
+      <span><i class="ri-linkedin-box-fill"></i></span>
+    </div>
+    <p>Travel makes one modest. You see what a tiny place you occupy in the world.</p>
+  </footer>
+
+</body>
+</html>
